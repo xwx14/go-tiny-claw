@@ -1,3 +1,3 @@
-module github.com/yourname/go-tiny-claw
+module github.com/xwx14/go-tiny-claw
 
 go 1.26.4

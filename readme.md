@@ -9,6 +9,7 @@ go-tiny-claw/
 │   ├── context/             # Token 监控、Prompt 动态组装
 │   ├── tools/               # 工具注册表、Middleware、基础极简工具(bash/edit等)
 │   ├── memory/              # 基于文件系统的记忆状态存取
+│   ├── schema/              # 公共数据结构
 │   └── feishu/              # 飞书机器人交互回调
 ├── go.mod
 └── README.md

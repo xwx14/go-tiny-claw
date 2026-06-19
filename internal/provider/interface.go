@@ -1,15 +1,12 @@
 package provider
 
-// Provider abstracts LLM API interactions.
-type Provider interface {
-	Chat(messages []Message) (*Response, error)
-}
+import (
+    "context"
+    "github.com/xwx14/go-tiny-claw/internal/schema"
+)
 
-type Message struct {
-	Role    string
-	Content string
-}
-
-type Response struct {
-	Content string
+// LLMProvider 定义了与大模型通信的统一契约
+type LLMProvider interface {
+    // Generate 接收当前的上下文历史、可用工具列表，并发起一次大模型推理
+    Generate(ctx context.Context, messages []schema.Message, availableTools []schema.ToolDefinition) (*schema.Message, error)
 }
